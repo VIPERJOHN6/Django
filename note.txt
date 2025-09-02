@@ -1,0 +1,10 @@
+# it is an open source
+# The architecture
+# Model view controller 
+# Model view template
+# setting up the environment
+# installation and building first project
+# setting configuration
+# running server development
+# creating false Django app
+# building an Api(Application programming interface)
